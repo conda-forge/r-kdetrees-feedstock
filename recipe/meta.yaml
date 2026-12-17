@@ -3,7 +3,7 @@
 
 package:
   name: r-kdetrees
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: {{ cran_mirror }}/src/contrib/Archive/kdetrees/kdetrees_{{ version }}.tar.gz
@@ -11,7 +11,7 @@ source:
 
 build:
   noarch: generic
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
